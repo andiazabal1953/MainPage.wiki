@@ -1,2 +1,2 @@
-**Calendario Schedulazione 2024 **
+**Calendario Schedulazione 2024**
 
