@@ -3,7 +3,7 @@
 
 | NOME JOB | PATH| DATA SCHEDULAZIONE | START| CONATENATO | SI| NO | START| Nome del job che rilascia |
 --- | --- | ---| --- | ---| --- | ---| --- | ---
-P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh
+P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | 
 NAR_AGGIORNA_ISTAT_ASL
 NAR_AGG_CARICHI
 NAR_AGGIORNA_CELIACI
