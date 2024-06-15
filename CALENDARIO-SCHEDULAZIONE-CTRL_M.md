@@ -55,5 +55,5 @@ i log sono in (alias : load):
 
 [Prova-Link-foto](#main/IMG_20230928_174437.jpg](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg)
 
-[segundo-link](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg?raw=true)
+[segundo-link](#https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg?raw=true)
  
