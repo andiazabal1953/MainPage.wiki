@@ -14,7 +14,7 @@
 [//]: # (questo è un commento)
 <div align="left">
       <a href="https://www.youtube.com/watch?v=2e9_jfzFr0g">
-	             <img src="https://img.youtube.com/vi/2e9_jfzFr0g.jpg/0" style="width:100%;">
+	             <img src="https://img.youtube.com/vi/2e9_jfzFr0g/0.jpg" style="width:100%;">
       </a>			 
 </div> 
 
