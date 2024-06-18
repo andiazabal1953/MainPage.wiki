@@ -41,4 +41,4 @@ Tables in the wiki:
 
 [//]: # (QUESTO E' UN COMMENTO )
 [//]: # (CORSO MARKDOWN )
-[//]: # https://www.youtube.com/watch?v=_PPWWRV6gbA&ab_channel=WebDevSimplified
+[//]: # (https://www.youtube.com/watch?v=_PPWWRV6gbA&ab_channel=WebDevSimplified)
