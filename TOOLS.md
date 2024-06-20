@@ -32,7 +32,7 @@ Questo è un emoij ma copiato brutalmente sul editor de GitHub
 😊
 
 
-**Questa è l maiera di pubblicare codice in GitHub, preceduto da 3 `**
+**Questa è l maniera di pubblicare codice in GitHub, preceduto da 3 `**
 ```js
 // This is a code block
 const a = 1;
