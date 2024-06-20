@@ -5,6 +5,7 @@ Normal text
 - Con una riga in BIANCO ho creato adesso un nuovo paragrafo  
 ***qui ho aggiunto 2 spazzi in bianco alla fine della riga precedente per creare una New Line sempre nello stesso paragrafo**
 
+[//]: # (questi 2 items Premessa e Spiegazione saranno chiamati dalla posizione TABLE OF CONTENTS)
 # Premessa
 ### Riga di Premessa numero 1
 ### Riga di Premessa numero 2 
