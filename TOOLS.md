@@ -60,7 +60,7 @@ https://blog.webdevsimplified.com
  
 * Asterisks
 * List
-  * Nested
+ * Nested
 
 
 
