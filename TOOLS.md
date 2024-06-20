@@ -81,9 +81,11 @@ Per posizionare si usa il segno :
 | ----: | :----: | :--- |
 | Kyle | 28 | Hi |
 | Sally | 45 | Bye |
+.
 
-Needs new lines between
+.
 
+Tracciamo una riga
 ---
 
   
