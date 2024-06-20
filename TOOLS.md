@@ -28,7 +28,7 @@ ___Questo è un testo in Bold+Italic preceduto con 3 Underscore all'inizio + 3 U
 
 ==Highlighted==
 
-<mark>Highlighted</mark>
+<mark>Questo è un testo Highlighted in modalità HTM</mark>
 
 
 
