@@ -88,7 +88,6 @@ Tracciamo una riga usando Asterischi ***
 ***
 
 Tracciamo una riga usando Trattini ---
----
 
 
 
