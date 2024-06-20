@@ -58,6 +58,10 @@ https://blog.webdevsimplified.com
    1.  Numbers
    2.  Don’t matter
  
+* Asterisks
+* List
+  * Nested
+
 
 
 
