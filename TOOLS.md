@@ -12,9 +12,12 @@ Normal text
 ####  4 cancelletti
 ##### 5 cancelletti  
 .  
-*This is italicized text*
-_This is also italicized text_
+*Questo è un testo in Italic*
+
+_anche questo è Italic ma preceduto il testo con 2 undergriund_
+
 **This is bold text**
+
 __This is also bold text__  
 
 
