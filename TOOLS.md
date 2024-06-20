@@ -58,8 +58,9 @@ https://blog.webdevsimplified.com
    1.  This is a nested level 1  
    2.  This is a nested level 1
        1.  This is a nested level 2  
-       2.  This is a nested level 3
-
+       2.  This is a nested level 2
+           1.  This is a nested level 3  
+           2.  This is a nested level 3
 
  
 * Asterisks
