@@ -42,7 +42,7 @@ const a = 1;
 .
 
 
-### **LINKS**
+#### **LINKS**
 [This is a link](https://blog.webdevsimplified.com)
   
 [Relative](/2023-06/markdown-crash-course)
@@ -52,21 +52,12 @@ https://blog.webdevsimplified.com
 <https://blog.webdevsimplified.com>
 
 
-
-.. Firs.
-.. Second
-
-1. Numbers
-
-1. Don’t matter
-¸¤ Firs²
-¯¤ Second
-
-1. Numbers
-
-2. Don’t matter
-
-
+#### **ORDERED LIST**
+1. First
+2. Second
+   1. Numbers
+   1. Don’t matter
+ 
 
 
 
