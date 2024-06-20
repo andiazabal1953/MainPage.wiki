@@ -1,8 +1,10 @@
 [//]: # (THE ONLY MARKDOWN CRASH COURSE https://www.youtube.com/watch?v=_PPWWRV6gbA&ab_channel=WebDevSimplified)
 Normal text
-ho fatto un salto riga riga (ma continua a visualizzarmi lo stesso paragrafo)
+- ho fatto un salto riga riga (ma continua a visualizzarmi lo stesso paragrafo)
 
-Con una riga in BIANCO ho creato adesso un nuovo paragrafo
+- Con una riga in BIANCO ho creato adesso un nuovo paragrafo  
+- qui invece ho aggiunto 2 spazzi in bianco alla fine della riga precedente per creare una New Line ma sempre nello stesso paragrafo
+
 
 
 
