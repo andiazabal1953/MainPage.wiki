@@ -120,7 +120,9 @@ sum (2,2)
 
 [![GRUPPO](https://private-user-images.githubusercontent.com/123630787/340020554-e90f1c07-982b-42b6-b511-b14e9048aeea.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTg0NzgwNjcsIm5iZiI6MTcxODQ3Nzc2NywicGF0aCI6Ii8xMjM2MzA3ODcvMzQwMDIwNTU0LWU5MGYxYzA3LTk4MmItNDJiNi1iNTExLWIxNGU5MDQ4YWVlYS5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNjE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDYxNVQxODU2MDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iODQ2OTZmYzY5MDgzNDRmMDE1ODFjMDRjMmViNWE0NmFmYzg4ZTQ2ZjI2YWEzMmRiYjcwNDhiZmIyYjE1ZTYzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.0JfDNCFdl4UaTkt1KiHkud2Dq4DGQl4k-aoU87OOMls)]  
  
-[![PAPPAGALLO](https://www.google.es/url?sa=i&url=https%3A%2F%2Fwww.my-personaltrainer.it%2Fmypet%2Fcome-insegnare-a-parlare-a-un-pappagallo.html&psig=AOvVaw1VCohw8xPQdaHQUZl6u9Cd&ust=1719003826929000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCKDti7CK64YDFQAAAAAdAAAAABAE)] 
+ 
+![PAPPAGALLO](https://www.my-personaltrainer.it/2023/09/29/insegnare-a-parlare-a-un-pappagallo_900x760.png)
+
 
 [prova link](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg "quando la freccia del mouse passa sopra qui si visualizza questo tip top")
 
