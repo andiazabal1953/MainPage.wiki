@@ -70,8 +70,17 @@ https://blog.webdevsimplified.com
 - [ ] Must include space
 - [x] Completed
 
-.
+### **TABLES**..
+| Name | Age |
+| ----- | --- |
+| Kyle | 28 |
+| Sally | 45 |
 
+
+| Right | Center | Left |
+| ----: | :----: | :--- |
+| Kyle | 28 | Hi |
+| Sally | 45 | Bye |
 
  
 
