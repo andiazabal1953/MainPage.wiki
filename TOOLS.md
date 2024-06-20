@@ -32,7 +32,7 @@ Questo è un emoij ma copiato brutalmente sul editor de GitHub
 😊
 
 
-**Questa è l maniera di pubblicare codice in GitHub, preceduto da 3 `**
+**Questa è l maniera di pubblicare codice in GitHub, preceduto da 3 `. You can also specify the language of your code block by adding the language name after the three ` characters**
 ```js
 // This is a code block
 const a = 1;
