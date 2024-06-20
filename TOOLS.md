@@ -91,7 +91,7 @@ Tracciamo una riga usando Trattini ---
 ***
 
 
-Inline code.To display code inline you can wrap your code in a single ` character. This is useful for displaying small snippets of code within a paragraph.  
+Inline code.To display code inline you can wrap your code in a single >`< character. This is useful for displaying small snippets of code within a paragraph.  
 JS Variable: `let x = 1`
 .
 
