@@ -69,8 +69,8 @@ https://blog.webdevsimplified.com
 * List
   * Nested
 
-+ Can I also use plus sign
-- Can I also use dash
++ You can also use plus sign
+- You Can also use dash
 .
 
 ### **CHECKLIST**.
