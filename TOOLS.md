@@ -94,7 +94,7 @@ Tracciamo una riga usando Trattini ---
 H~2~0
 
 
-Inline code
+Inline code  
 JS Variable: `let x = 1`
 .
 
