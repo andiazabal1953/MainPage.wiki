@@ -83,8 +83,6 @@ Per posizionare si usa il segno :
 | Sally | 45 | Bye |
 .
 
-.
-
 Tracciamo una riga
 ---
 
