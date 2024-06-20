@@ -22,7 +22,7 @@ __Questo è un testo in Bold preceduto con 2 Underscore all'inizio + 2 Underscor
 
 ***Questo è un testo in Bold+Italic preceduto con 3 asterichi all'inizio + 3 asterischi alla fine del testo***
 
-___Questo è un testo in Bold+Italic preceduto con 3 Underscore all'inizio + 2 Underscore alla fine del testo___
+___Questo è un testo in Bold+Italic preceduto con 3 Underscore all'inizio + 3 Underscore alla fine del testo___
 
 
 
