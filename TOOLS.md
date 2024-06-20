@@ -123,7 +123,7 @@ sum (2,2)
 
  
 
-[prova link](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg)
+[prova link](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg)"quando la freccia del mouse passa sopra qui si visualizza questo tip top"
 
 [//]: # (ATTENZIONE: in questo esempio 2e9_jfzFr0g è il vero link al video di youtube intanto che 2e9_jfzFr0g/0.jpg è l'ultima immagine del video )
 <div align="left">
