@@ -1,6 +1,7 @@
 Normal text
 ho fatto un salto riga riga (ma continua a visualizzarmi lo stesso paragrafo)
 
+[//]: # (THE ONLY MARKDOWN CRASH COURSE https://www.youtube.com/watch?v=_PPWWRV6gbA&ab_channel=WebDevSimplified)
 
 
 
