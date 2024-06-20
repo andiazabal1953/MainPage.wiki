@@ -81,6 +81,7 @@ Per posizionare si usa il segno :
 | ----: | :----: | :--- |
 | Kyle | 28 | Hi |
 | Sally | 45 | Bye |
+.
 
 
 Tracciamo una riga usando Trattini ---
