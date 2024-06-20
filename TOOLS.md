@@ -94,8 +94,11 @@ Tracciamo una riga usando Trattini ---
 Inline code  
 JS Variable: `let x = 1`
 .
+This is `inline code` within a paragraph.
 
 .
+
+
 
 
 
