@@ -64,7 +64,6 @@ https://blog.webdevsimplified.com
        * Item 3
 
 
-- Dash
 * Asterisks
 - Dash
 * List
