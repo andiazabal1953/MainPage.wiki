@@ -6,7 +6,11 @@ Normal text
 ***qui ho aggiunto 2 spazzi in bianco alla fine della riga precedente per creare una New Line sempre nello stesso paragrafo**
 
 
-
+#     1 cancelletto
+##    2 cancelletti
+###   3 cancelletti
+####  4 cancelletti
+##### 5 cancelletti
 
 
 
