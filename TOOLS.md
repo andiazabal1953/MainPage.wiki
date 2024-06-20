@@ -76,7 +76,7 @@ https://blog.webdevsimplified.com
 | Kyle | 28 |
 | Sally | 45 |
 
-
+Per posizionare si usa il segno :
 | Right | Center | Left |
 | ----: | :----: | :--- |
 | Kyle | 28 | Hi |
