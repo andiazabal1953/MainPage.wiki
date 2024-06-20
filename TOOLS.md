@@ -5,6 +5,16 @@ Normal text
 - Con una riga in BIANCO ho creato adesso un nuovo paragrafo  
 ***qui ho aggiunto 2 spazzi in bianco alla fine della riga precedente per creare una New Line sempre nello stesso paragrafo**
 
+# Premessa
+Riga di premessa numero 1  
+Riga di premessa numero 1  
+
+# Spegazione
+Riga di Spiegazione numero 1  
+Riga di Spiegazione numero 1  
+
+
+
 
 #     1 cancelletto
 ##    2 cancelletti
@@ -146,12 +156,6 @@ Prova di salto al header Links 01
 
 
 
-# Premessa
-Riga di premessa numero 1  
-Riga di premessa numero 1  
 
-# Spegazione
-Riga di Spiegazione numero 1  
-Riga di Spiegazione numero 1  
 
 
