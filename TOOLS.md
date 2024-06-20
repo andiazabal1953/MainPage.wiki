@@ -102,7 +102,11 @@ Inline code
 JS Variable: `let x = 1`  
 This is `inline code` within a paragraph.
 
-.
+Fenced code block
+```
+const sum = (a, b) ==> a + b
+sum (2,2)
+```
 
 
 
