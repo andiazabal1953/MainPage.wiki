@@ -83,8 +83,11 @@ Per posizionare si usa il segno :
 | Sally | 45 | Bye |
 .
 
-Tracciamo una riga
+Tracciamo una riga usando Trattini ---
 ---
+
+Tracciamo una riga usando Asterischi ***
+***
 
   
 
