@@ -42,7 +42,7 @@ const a = 1;
 .
 
 
-#### **LINKS**
+### **LINKS**
 [This is a link](https://blog.webdevsimplified.com)
   
 [Relative](/2023-06/markdown-crash-course)
@@ -52,7 +52,7 @@ https://blog.webdevsimplified.com
 <https://blog.webdevsimplified.com>
 
 
-#### **ORDERED LIST**
+### **ORDERED LIST**
 1. First
 2. Secondhttps://github.com/andiazabal1953/MainPage/wiki/TOOLS/_history
    1.  Numbers
@@ -66,7 +66,9 @@ https://blog.webdevsimplified.com
 - Can I also use dash
 .
 
-.
+### **CHECKLIST**.
+- [ ] Must include space
+- [x] Completed
 
 .
 
