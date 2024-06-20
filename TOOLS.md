@@ -12,13 +12,13 @@ Normal text
 ####  4 cancelletti
 ##### 5 cancelletti  
 .  
-*Questo è un testo in Italic*
+*Questo è un testo in Italic preceduto con 1 asterico all'inizio + 1 asterisco alla fine del testo*
 
-_anche questo è Italic ma preceduto il testo con 2 undergriund_
+_Questo è un testo in Italic preceduto con 1 underscore all'inizio + 1 underscore alla fine del testo_
 
-**This is bold text**
+**Questo è un testo in Bold preceduto con 2 asterichi all'inizio + 2 asterischi alla fine del testo**
 
-__This is also bold text__  
+__Questo è un testo in Bold preceduto con 2 Underscore all'inizio + 2 Underscore alla fine del testo__  
 
 
 
