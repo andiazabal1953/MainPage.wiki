@@ -118,10 +118,7 @@ sum (2,2)
 
 .
 ![GRUPPO](https://private-user-images.githubusercontent.com/123630787/340020554-e90f1c07-982b-42b6-b511-b14e9048aeea.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTg5MTg5MTMsIm5iZiI6MTcxODkxODYxMywicGF0aCI6Ii8xMjM2MzA3ODcvMzQwMDIwNTU0LWU5MGYxYzA3LTk4MmItNDJiNi1iNTExLWIxNGU5MDQ4YWVlYS5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNjIwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDYyMFQyMTIzMzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMDk4ZmNhYmI0ZTJkYTk0YTFmZTc5ZTYzZThiY2E3ZDM4NTEzZWYyZDhmZGEyMjJhNDYxMjllZDk0OTlmZTAxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.y-N4U63ZJr2FxyLLc-6SaEGsBIkibpV_yg7df5uAZbw "Pizzeria Freeway di Rho")
-
-![PAPPAGALLO](https://www.retif.it/media/catalog/product/6/0/602739_Retif_PH_01.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=923&width=923&canvas=923:923)
-
-
+ 
 [prova link](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg "quando la freccia del mouse passa sopra qui si visualizza questo tip top")
 
 Prova di salto al header Links 01   
