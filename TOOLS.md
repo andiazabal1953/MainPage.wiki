@@ -26,10 +26,7 @@ ___Questo è un testo in Bold+Italic preceduto con 3 Underscore all'inizio + 3 U
 
 ~~Questo è un testo barrato preceduto con 2 segni ~~ all'inizio + 2 segni ~~ alla fine del testo~~
 
-==Highlighted==
-
-
-<mark>Questo è un testo Highlighted in modalità HTM</mark>
+<mark>Questo è un testo Highlighted in modalità HTM perch'è l'unica maniera</mark>
 
 
 
