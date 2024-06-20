@@ -6,12 +6,12 @@ Normal text
 ***qui ho aggiunto 2 spazzi in bianco alla fine della riga precedente per creare una New Line sempre nello stesso paragrafo**
 
 # Premessa
-### Riga di premessa numero 1
-### Riga di premessa numero 2 
+### Riga di Premessa numero 1
+### Riga di Premessa numero 2 
 
-# Spegazione
+# Spiegazione
 Riga di Spiegazione numero 1  
-Riga di Spiegazione numero 1  
+Riga di Spiegazione numero 2  
 
 
 
@@ -153,9 +153,10 @@ Prova di salto al header Links 01
 
 **TABLE OF CONTENT**  
 - [Premessa](#Premessa)
-  - [Riga di premessa numero 1](#Riga-di-premessa-numero-1)  
-  - [Riga di premessa numero 2](#Riga-di-premessa-numero-2)  
-
-
+  - [Riga di Premessa numero 1](#Riga-di-premessa-numero-1)  
+  - [Riga di Premessa numero 2](#Riga-di-premessa-numero-2)  
+- [Spiegazione](#Spiegazione)
+  - [Riga di Spiegazione numero 1](#Riga-di-premessa-numero-1)  
+  - [Riga di Spiegazione numero 2](#Riga-di-premessa-numero-2)  
 
 
