@@ -124,8 +124,9 @@ sum (2,2)
  
 
 [prova link](https://github.com/andiazabal1953/MainPage/blob/main/IMG_20230928_174437.jpg "quando la freccia del mouse passa sopra qui si visualizza questo tip top")
-Prova di salto al header Links 01 
-[questo salta al header Links 01](Links 01)
+
+Prova di salto al header Links 01   
+[questo salta al header Links 01](#Links 01)
 
 [//]: # (ATTENZIONE: in questo esempio 2e9_jfzFr0g è il vero link al video di youtube intanto che 2e9_jfzFr0g/0.jpg è l'ultima immagine del video )
 <div align="left">
