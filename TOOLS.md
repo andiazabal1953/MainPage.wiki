@@ -62,7 +62,14 @@ https://blog.webdevsimplified.com
        1.  This is a nested level 2  
        2.  This is a nested level 2  
        * Item 3
-       
+
+
+1. Item 2
+1. Item 4
+1. Item 3
+1, Item 1       
+
+
 
  
 * Asterisks
