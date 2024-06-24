@@ -24,14 +24,14 @@ In this section provide the details related to your conceptual information. This
 ### Example
 In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 
-Task
+## Task
 Summary
 In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.
 
-Prerequisites
+### Prerequisites
 In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
 
-Steps
+### Steps
 In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
 
 Result
