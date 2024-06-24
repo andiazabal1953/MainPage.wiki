@@ -56,35 +56,6 @@ i log sono in (alias : load):
 
 
 
-
-
-
-
-
-
-|<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|<nobr>DATA SCHEDULAZIONE</nobr>|<nobr>START</nobr>|
-|----|---------|----------------------|---------|
-|<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|<nobr>da calendario PAME</nobr>|
-
-
-
-
-
-
-
-|<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|<nobr>DATA SCHEDULAZIONE</nobr>|<nobr>START</nobr>|
-|--------------|-----------------------------|--------|--------|
-|<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|<nobr>da calendario PAME</nobr>|
-
-
-
-
-|<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|<nobr>DATA SCHEDULAZIONE</nobr>|<nobr>START</nobr>|<nobr>CONCATENATO</nobr>|</nobr>|<nobr>SI</nobr>|</nobr>|<nobr>NO</nobr>|<nobr>NOME DEL JOB CHE RILASCIA</nobr>|
-|----|---------|---------|---------|---------|---------|
-|<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|<nobr>da calendario PAME</nobr>|<nobr></nobr>|
-
-
-
  
 |<nobr>NAR_AGG_CARICHI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/agg_carichi.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>22:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_AGGIORNA_CELIACI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>18:30</nobr>|<nobr>CONCATENA</nobr>|
