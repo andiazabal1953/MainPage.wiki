@@ -7,7 +7,7 @@
 
 | NOME JOB | PATH | DATA_SCHEDULAZIONE | START| CONATENATO | SI| NO | Nome_del_job_che_rilascia |
 --- | ---------------------------------------------- | --- | --- | --- | --- | --- | --- |
----------------------------------------------- | --------------------------------------------------------------------- | -------------------------- | | | | 
+---------------------------------------------- | 999999999999999999999999999999999999999999999999999999999999999999999999 | -------------------------- | | | | 
 P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | | | | 
 NAR_AGGIORNA_ISTAT_ASL | sh /NAR/staging/SCRIPT/ScriptProd/sqldcdcod.pro aggiorna_istat_asl | TUTTI I GIORNI | 
 NAR_AGG_CARICHI
