@@ -72,7 +72,7 @@ i log sono in (alias : load):
 
 
 |<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|<nobr>DATA SCHEDULAZIONE</nobr>|<nobr>START</nobr>|
-|--------|--------|--------|--------|
+|--------------|-----------------------------|--------|--------|
 |<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|<nobr>da calendario PAME</nobr>|
 
 
