@@ -11,7 +11,7 @@
 P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | | | | 
 NAR_AGGIORNA_ISTAT_ASL | sh /NAR/staging/SCRIPT/ScriptProd/sqldcdcod.pro aggiorna_istat_asl | TUTTI I GIORNI | 18:30 | | | X | 
 NAR_AGG_CARICHI | sh /NAR/staging/SCRIPT/ScriptProd/agg_carichi.sh | TUTTI I GIORNI | 22:00 | | | X | 
-NAR_AGGIORNA_CELIACI
+NAR_AGGIORNA_CELIACI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci | TUTTI I GIORN | 18:30 | 
 NAR_AGGIORNA_MEDICI
 NAR_Aggiorna_MOV37
 NAR_AGGIORNA_VR_DWH
@@ -56,8 +56,6 @@ i log sono in (alias : load):
 
 
 
- 
-|<nobr>NAR_AGG_CARICHI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/agg_carichi.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>22:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_AGGIORNA_CELIACI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>18:30</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_AGGIORNA_MEDICI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_medici_gdc</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>20:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_Aggiorna_MOV37</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/aggiorna_37.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>03:00</nobr>|<nobr>CONCATENA</nobr>|
