@@ -19,7 +19,7 @@
 ||         |  |         |
 |     |  |         |   a value      |
 ||         |         |         |
-|     |         | This is a long value |       but why? |
+|     |         | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh |       but why? |
 |     |         |         |         |
 |     |                                           |         | Here is something |
 |  |         |   |         |
