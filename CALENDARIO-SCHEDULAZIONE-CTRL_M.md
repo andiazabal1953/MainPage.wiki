@@ -10,7 +10,7 @@ NAR_AGGIORNA_CELIACI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_
 NAR_AGGIORNA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_medici_gdc | TUTTI I GIORNI | 20;00 | | | X |
 NAR_Aggiorna_MOV37 | sh /NAR/staging/JOB_NAR/SH/aggiorna_37.sh | TUTTI I GIORNI | 03:00 | | | X |
 NAR_AGGIORNA_VR_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_aggiorna_vr_dwh | TUTTI I GIORNI | 23:00 | | | X | 
-NAR_AMBITI_CARENTI
+NAR_AMBITI_CARENTI | sh /NAR/staging/SCRIPT/ScriptProd/Ambiti_Carenti.sh | Semestrale | 19:00 | | | X | 
 NAR_BAC_DIFF
 NAR_BONIFICA_DENORM_ASS_GIORNA
 NAR_BONIFICA_DENORM_MED_GIORNA
@@ -52,7 +52,7 @@ i log sono in (alias : load):
 
  
  
-|<nobr>NAR_AGGIORNA_VR_DWH</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_aggiorna_vr_dwh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
+ 
 |<nobr>NAR_AMBITI_CARENTI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/Ambiti_Carenti.sh</nobr>|<nobr>Semestrale</nobr>|<nobr>19:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_BAC_DIFF</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/differenze_aslbda.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>01:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_BONIFICA_DENORM_ASS_GIORNA</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_ass_giorna</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>18:30</nobr>|<nobr>CONCATENA</nobr>|
