@@ -6,8 +6,8 @@
 P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | | | | 
 NAR_AGGIORNA_ISTAT_ASL | sh /NAR/staging/SCRIPT/ScriptProd/sqldcdcod.pro aggiorna_istat_asl | TUTTI I GIORNI | 18:30 | | | X | 
 NAR_AGG_CARICHI | sh /NAR/staging/SCRIPT/ScriptProd/agg_carichi.sh | TUTTI I GIORNI | 22:00 | | | X | spostato alle 3.00 del mattino in data 10/01/2022 |
-NAR_AGGIORNA_CELIACI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci | TUTTI I GIORNI | 18:30 | 
-NAR_AGGIORNA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_medici_gdc | TUTTI I GIORNI | 20;00 |
+NAR_AGGIORNA_CELIACI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci | TUTTI I GIORNI | 18:30 | | | X | 
+NAR_AGGIORNA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_medici_gdc | TUTTI I GIORNI | 20;00 | | | X |
 NAR_Aggiorna_MOV37
 NAR_AGGIORNA_VR_DWH
 NAR_AMBITI_CARENTI
