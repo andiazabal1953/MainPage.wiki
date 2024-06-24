@@ -11,7 +11,7 @@ NAR_AGGIORNA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_m
 NAR_Aggiorna_MOV37 | sh /NAR/staging/JOB_NAR/SH/aggiorna_37.sh | TUTTI I GIORNI | 03:00 | | | X |
 NAR_AGGIORNA_VR_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_aggiorna_vr_dwh | TUTTI I GIORNI | 23:00 | | | X | 
 NAR_AMBITI_CARENTI | sh /NAR/staging/SCRIPT/ScriptProd/Ambiti_Carenti.sh | Semestrale | 19:00 | | | X | 
-**NAR_BAC_DIFF | sh /NAR/staging/JOB_NAR/SH/differenze_aslbda.sh | TUTTI I GIORNI | 01:00 | | | X | DISMESSO |**
+**NAR_BAC_DIFF** | sh /NAR/staging/JOB_NAR/SH/differenze_aslbda.sh | TUTTI I GIORNI | 01:00 | | | X | DISMESSO |
 NAR_BONIFICA_DENORM_ASS_GIORNA
 NAR_BONIFICA_DENORM_MED_GIORNA
 NAR_BONIFICA_DENORM_INVIO_MAIL
