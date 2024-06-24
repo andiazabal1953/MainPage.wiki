@@ -11,7 +11,7 @@
 | NOME JOB | PATH | DATA SCHEDULAZIONE | START |
 | --- | ----------- | ----------- | ----------- |
 | Texto | Texto |
-| P566_000 - P566_001     | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME |
+| P566_000 - P566_001                           | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME |
 
 
 
