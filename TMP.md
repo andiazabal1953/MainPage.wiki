@@ -7,11 +7,6 @@
 | <div style="width:150px" /> Header Text | Some other header longer |
 
 
-| <div style="width:150px" /> NOME JOB | PATH | DATA SCHEDULAZIONE | START |
-
-
-
-
 
 
 
