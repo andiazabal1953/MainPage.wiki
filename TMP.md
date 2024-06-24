@@ -11,7 +11,7 @@
 | Título | Título |
 | --- | ----------- |
 | Texto | Texto |
-| Texto     | Texto |
+| Texto     | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh |
 
 
 
