@@ -8,7 +8,7 @@
 
 
 
-| Título | Título |
+| NOME JOB | PATH |
 | --- | ----------- |
 | Texto | Texto |
 | Texto     | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh |
