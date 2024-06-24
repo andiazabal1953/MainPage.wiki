@@ -132,9 +132,9 @@ i log sono in (alias : load):
   
  
 
-|`          Title           `|`          Title          `|
-|----|---------|
-|`          Value1           `|`          Value2           `|
+|`          Title           `|`          Title          `|`          Title          `|`          Title          `|`          Title          `|
+|----|---------|---------|---------|---------|
+|`          Value1           `|`          Value2           `|`          Value2           `|`          Value2           `|`          Value2           `|
 
  
  
