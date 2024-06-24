@@ -53,7 +53,7 @@ Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql):
 i log sono in (alias : load):
 /NAR/staging/LOAD"
 
-
+|<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|
 
 |<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|<nobr>DATA SCHEDULAZIONE</nobr>|<nobr>START</nobr>|</nobr>|<nobr>CONCATENATO</nobr>|</nobr>|<nobr>SI</nobr>|</nobr>|<nobr>NO</nobr>|<nobr>NOME DEL JOB CHE RILASCIA</nobr>|
 |----|---------|---------|---------|---------|---------|---------|
