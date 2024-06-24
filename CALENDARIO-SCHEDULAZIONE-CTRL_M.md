@@ -132,7 +132,7 @@ i log sono in (alias : load):
   
  
 
-|`          Title           `|`          Title          `|`          Title          `|`          Title          `|`          Title          `|
+|`          NOME JOB           `|`          PATH          `|`          DATA SCHEDULAZIONE          `|`          START          `|`          CONCATENATO          `|
 |----|---------|---------|---------|---------|
 |`          Value1           `|`          Value2           `|`          Value2           `|`          Value2           `|`          Value2           `|
 
