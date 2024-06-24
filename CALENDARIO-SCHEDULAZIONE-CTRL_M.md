@@ -50,7 +50,6 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 
 
-|<nobr>NAR_BAC_DIFF</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/differenze_aslbda.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>01:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_BONIFICA_DENORM_ASS_GIORNA</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_ass_giorna</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>18:30</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_BONIFICA_DENORM_MED_GIORNA</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_BONIFICA_DENORM_INVIO_MAIL</nobr>|<nobr><sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
