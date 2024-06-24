@@ -1,3 +1,5 @@
+
+***
 # **Calendario Schedulazione 2024**
 
 | NOME JOB | PATH | DATA_SCHEDULAZIONE | START| CONATENATO | SI| NO | Nome del job che rilascia |
@@ -81,3 +83,4 @@ i log sono in (alias : load):
 |<nobr>NAR_FNC_SCRIVI_VPM_PIC</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi</nobr>|<nobr>c</nobr>|<nobr>il 5 di ogni mese</nobr>|<nobr>02:30</nobr>|<nobr>CONCATENA</nobr>|
   
   
+***
