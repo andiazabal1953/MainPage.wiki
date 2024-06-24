@@ -42,7 +42,7 @@ th, td {
     <td >¿Alguna vez has puesto a prueba tu conocimiento sobre el mundo, la historia, las ciencias, el lenguaje y el arte? Tal vez no seas un sabelotodo ni un investigador que pasa sus días en un laboratorio con los ojos pegados a un microscopio, pero hay ciertos datos que deberías conocer para tener una noción del paso del hombre por la Tierra y la complejidad de sus acciones.</td>
     <td>Medir la profundidad de tu cultura general.</td>
     <td>Medir el conocimiento general de la Organización.</td>
-    <td>Cultura General.dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd</td>
+    <td>Cultura General.ddddddddddddddddddddddddddddddddddddddddddddddddddddddd dddddddddddddddddddddddddddddddddddddddddddddddddddddddd</td>
   </tr>
     
 </table>
