@@ -1,13 +1,13 @@
 # **Calendario Schedulazione 2024**
 
-|<nobr>Title</nobr>|<nobr>Title</nobr>|
+|<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|
 |----|---------|
-|<nobr>Value</nobr>|<nobr>Value</nobr>|
+|<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|
 
 
 | NOME JOB | PATH | DATA_SCHEDULAZIONE | START| CONATENATO | SI| NO | START| Nome del job che rilascia |
 --- | --- | :--- | --- | --- | --- | --- | --- | ---
-P566_000 - P566_001 | `  sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh   ` | da calendario PAME | 
+P566_000 - P566_001 | NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | 
 NAR_AGGIORNA_ISTAT_ASL
 NAR_AGG_CARICHI
 NAR_AGGIORNA_CELIACI
