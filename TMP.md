@@ -8,8 +8,8 @@
 
 
 
-| NOME JOB | PATH | DATA SCHEDULAZIONE |
-| --- | ----------- | ----------- |
+| NOME JOB | PATH | DATA SCHEDULAZIONE | START |
+| --- | ----------- | ----------- | ----------- |
 | Texto | Texto |
 | Texto     | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh |
 
