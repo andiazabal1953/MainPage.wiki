@@ -15,6 +15,28 @@
 
 
 
+<table style="width:100%" border=1>
+      <tr>
+        <th style="width:15px"></th>
+        <th style="width:50px">Clave</th>
+        <th style="width:50px">Tópico</th> 
+        <th style="width:50px">Descripcion</th>
+        <th style="width:50px">Objetivo</th>
+        <th style="width:50px">Justificación</th>
+        <th style="width:50px">Área de estudio</th>
+      </tr>
+      <tr>
+        <td style="width:15px;"></td>
+        <td style="width:50px;">001</td>
+        <td style="width:50px;">Cultura General.</td> 
+        <td style="width:50px;">¿Alguna vez has puesto a prueba tu conocimiento sobre el mundo, la historia, las ciencias, el lenguaje y el arte? Tal vez no seas un sabelotodo ni un investigador que pasa sus días en un laboratorio con los ojos pegados a un microscopio, pero hay ciertos datos que deberías conocer para tener una noción del paso del hombre por la Tierra y la complejidad de sus acciones.</td>
+        <td style="width:50px;">Medir la profundidad de tu cultura general.</td>
+        <td style="width:50px;">Medir el conocimiento general de la Organización.</td>
+        <td style="width:50px;">Cultura General.dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd</td>
+      </tr>
+        
+    </table>
+
 
 
 
