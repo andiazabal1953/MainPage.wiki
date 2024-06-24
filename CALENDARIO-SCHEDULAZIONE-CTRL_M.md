@@ -130,11 +130,4 @@ i log sono in (alias : load):
 |<nobr>NAR_STAT_MED_FORM_ASSOCI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/Stat_Med_Form_Ass</nobr>|<nobr>oc.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_FNC_SCRIVI_VPM_PIC</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi</nobr>|<nobr>c</nobr>|<nobr>il 5 di ogni mese</nobr>|<nobr>02:30</nobr>|<nobr>CONCATENA</nobr>|
   
- 
-
-|`          NOME JOB           `|`          PATH          `|`          DATA SCHEDULAZIONE          `|`          START          `|`          CONCATENATO          `|
-|----|---------|---------|---------|---------|
-|`          Value1           `|`          Value2           `|`          Value2           `|`          Value2           `|`          Value2           `|
-
- 
- 
+  
