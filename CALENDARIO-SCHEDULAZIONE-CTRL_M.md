@@ -1,10 +1,5 @@
 # **Calendario Schedulazione 2024**
 
-|<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|
-|----|---------|
-|<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|
-
-
 | NOME JOB | PATH | DATA_SCHEDULAZIONE | START| CONATENATO | SI| NO | Nome_del_job_che_rilascia |
 --- | ---------------------------------------------- | --- | --- | --- | --- | --- | --- |
 ******************************** | ********************************************************************************** | -------------------------- | | | | 
