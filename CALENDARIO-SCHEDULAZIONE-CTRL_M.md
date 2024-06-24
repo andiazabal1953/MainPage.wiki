@@ -6,7 +6,7 @@
 
 
 | NOME JOB | PATH | DATA_SCHEDULAZIONE | START| CONATENATO | SI| NO | START| Nome del job che rilascia |
---- | --- | :--- | --- | --- | --- | --- | --- | ---
+--- | --- | :--- | --- | --- | --- | --- | --- | ---|
 P566_000 - P566_001 | NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | 
 NAR_AGGIORNA_ISTAT_ASL
 NAR_AGG_CARICHI
@@ -54,7 +54,7 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 
 |<nobr>NOME JOB</nobr>|<nobr>PATH</nobr>|<nobr>DATA SCHEDULAZIONE</nobr>|<nobr>START</nobr>|<nobr>CONCATENATO</nobr>|
-|----|---------|--------|--------|--------|
+|--------|--------|--------|--------|--------|
 |<nobr>P566_000 - P566_001</nobr>|<nobr>sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh</nobr>|<nobr>da calendario PAME</nobr>|<nobr></nobr>|
 
 
