@@ -19,7 +19,7 @@ NAR_BONIFICA_DENORM_MED_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro
 NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh | TUTTI I GIORNI | | | X | | Fine catena jobs |
 NAR_CRIC | /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh | TUTTI I GIORNI | 05:00 | | | X | |
 NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti | TUTTI I GIORNI | 23:59 | | | X | 
-NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | TUTTI I GIORNI | 00:10 | | | X | 
+NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | 1° giorno del mese | 00:10 | | | X | 
 NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE
 NAR_VARIAZIONI-ANAGRAFICHE
 NAR_HR_FINEMESE
