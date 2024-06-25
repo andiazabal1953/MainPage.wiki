@@ -50,7 +50,7 @@ Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql):
 /NAR/staging/JOB_NAR/Sql
 i log sono in (alias : load):
 /NAR/staging/LOAD"
-| | *************************************************************************************** | | | | | | ************************************ |
+| ************* | *************************************************************************************** | | | | | | ************************************ |
 
  
 |<nobr>NAR_ESTRAE_</nobr>|<nobr>VARIAZIONI_ANAGRAFICHE</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>19:00</nobr>|<nobr>CONCATENA</nobr>|
