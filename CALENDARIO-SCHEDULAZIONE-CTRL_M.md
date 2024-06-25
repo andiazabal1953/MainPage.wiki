@@ -15,8 +15,8 @@ NAR_AGGIORNA_VR_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_aggior
 NAR_AMBITI_CARENTI | sh /NAR/staging/SCRIPT/ScriptProd/Ambiti_Carenti.sh | Semestrale | 19:00 | | | X | 
 ~~NAR_BAC_DIFF~~ | ~~sh /NAR/staging/JOB_NAR/SH/differenze_aslbda.sh~~ | ~~TUTTI I GIORNI~~ | ~~01:00~~ | | | ~~X~~ | **DISMESSO** |
 NAR_BONIFICA_DENORM_ASS_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_ass_giorna | TUTTI I GIORNI | 18:30 | | X | | Rilascia quello sotto indicato | 
-NAR_BONIFICA_DENORM_MED_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna | UTTI I GIORNI | | | X | | Rilascia quello sotto indicato |
-NAR_BONIFICA_DENORM_INVIO_MAIL
+NAR_BONIFICA_DENORM_MED_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna | TUTTI I GIORNI | | | X | | Rilascia quello sotto indicato |
+NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh | TUTTI I GIORNI | | | X | | Fine catena jobs |
 NAR_CRIC
 NAR_DEBUG_ESITI
 NAR_ELENCHI_ASL_MENSILE IMPORTANTE
@@ -52,8 +52,8 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 
 
-|<nobr>NAR_BONIFICA_DENORM_MED_GIORNA</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_BONIFICA_DENORM_INVIO_MAIL</nobr>|<nobr><sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
+ 
+|<nobr>NAR_BONIFICA_DENORM_INVIO_MAIL</nobr>|<nobr><</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_CRIC</nobr>|<nobr>/NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>05:00</nobr>|<nobr>CONCATENA</nobr>|
 |<no</nobr>|<nobr>>NAR_DEBUG_ESITI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:59</nobr>|<nobr>CONCATENA</nobr>|
 |<no</nobr>|<nobr>>NAR_ELENCHI_ASL_MENSILE IMPORTANTE</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh</nobr>|<nobr>1 Giorno del mese</nobr>|<nobr>00:10</nobr>|<nobr>CONCATENA</nobr>|
