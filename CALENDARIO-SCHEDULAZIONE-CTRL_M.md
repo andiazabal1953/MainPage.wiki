@@ -18,7 +18,7 @@ NAR_BONIFICA_DENORM_ASS_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro
 NAR_BONIFICA_DENORM_MED_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna | TUTTI I GIORNI | | | X | | Rilascia quello sotto indicato |
 NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh | TUTTI I GIORNI | | | X | | Fine catena jobs |
 NAR_CRIC | /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh | TUTTI I GIORNI | 05:00 | | | X | |
-NAR_DEBUG_ESITI
+NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti | TUTTI I GIORNI | 23:59 | | | X | 
 NAR_ELENCHI_ASL_MENSILE IMPORTANTE
 NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE
 NAR_VARIAZIONI-ANAGRAFICHE
@@ -52,7 +52,7 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 
 
-|<no</nobr>|<nobr>>NAR_DEBUG_ESITI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:59</nobr>|<nobr>CONCATENA</nobr>|
+|<no</nobr>|<nobr>>NAR_DEBUG_ESITI</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:59</nobr>|<nobr>CONCATENA</nobr>|
 |<no</nobr>|<nobr>>NAR_ELENCHI_ASL_MENSILE IMPORTANTE</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh</nobr>|<nobr>1 Giorno del mese</nobr>|<nobr>00:10</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_ESTRAE_</nobr>|<nobr>VARIAZIONI_ANAGRAFICHE</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>19:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_VARIAZIONI-ANAGRAFICH</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/AOS/comunicaVariazioniAnagrafiche_R.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
