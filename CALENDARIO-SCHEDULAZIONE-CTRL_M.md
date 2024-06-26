@@ -21,7 +21,7 @@ NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_e
 NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | 1° giorno del mese | 00:10 | | | X | 
 NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche | TUTTI I GIORNI | 19:00 | | X | | Rilascia quello sotto indicato | 
 NAR_VARIAZIONI-ANAGRAFICHE | sh /NAR/staging/JOB_NAR/SH/AOS/comunicaVariazioniAnagrafiche_R.sh | TUTTI I GIORNI | | | X | | Fine catena jobs | 
-NAR_HR_FINEMESE | sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql) | ogni giorno 15 del mese | | | | X |  
+NAR_HR_FINEMESE | sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql) | ogni giorno 15 del mese | 23:00 | | | X | modificata da fine mese a 15 mese in data 09/03/2018   (nel pkg contenuto lancio funzione  fnc_popola_cronici ) |  
 NAR_INFO_COMUNIC_NAR
 NAR_LANCIA_SNAP_STAD_STAE_STAS
 NAR_LOCALITA_MEF
