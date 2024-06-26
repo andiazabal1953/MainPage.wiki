@@ -33,7 +33,7 @@ NAR_POPOLA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro popola_sosiacdi | d
 NAR_POPOLA_ASS_X_SIRE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_popola_ass_x_sire | TUTTI I GIORNI | 23:00 | | X | |
 NAR_POPOLA_TABELLA_CONSENSO | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_popola_fse | TUTTI I GIORNI | 05:00 | | X | | 
 NAR_PREPARA_BKFM | sh /export/home/narprod/NAR/PRODUZIONE/NAR_prepara_bkfm.sh | TUTTI I GIORNI | 23:50 | | X | | 
-NAR_Refresh_FAST_FLUSAMPR
+NAR_Refresh_FAST_FLUSAMPR | /export/home/ora10/schedulati/ksh/Refresh_FAST_FLUSAMPR.ksh | TUTTI I GIORNI | 04:50 | | X | | 
 P566_REFRESH_ASS.TI_DENORM_SEM
 NAR_REPORT_SEMESTRALE
 NAR_RIELABORA_BACHECA_MEDICI
@@ -51,8 +51,8 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 | ***************************************************** | ******************************************************************************************** | | | | |***************************************** | **************************************************************************** |
 
-|<nobr>NAR_PREPARA_BKFM</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>23:50</nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_Refresh_FAST_FLUSAMPR</nobr>|<nobr>/export/home/ora10/schedulati/ksh/Refresh_FAST_FLUSAMPR.ksh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>04:00</nobr>|<nobr>CONCATENA</nobr>|
+ 
+|<nobr>NAR_Refresh_FAST_FLUSAMPR</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>04:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>P</nobr>|<nobr>566_REFRESH_ASS.TI_DENORM_SEM</nobr>|<nobr>/NAR/staging/SCRIPT/ScriptProd/refresh_assistibili_denorm_sem.sh</nobr>|<nobr>Ogni sei mesi 30/06 - 01/01</nobr>|<nobr>23:55</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_REPORT_SEME</nobr>|<nobr>STRALE</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/jreport_semestrali.sh</nobr>|<nobr>Ogni sei mesi 02/07 - 03/01</nobr>|<nobr>21:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_RIELABORA_BACHECA_MEDICI<</nobr>|<nobr>/nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro rielabora_bacheca</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>03:00</nobr>|<nobr>CONCATENA</nobr>|
