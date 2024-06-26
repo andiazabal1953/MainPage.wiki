@@ -25,7 +25,7 @@ NAR_HR_FINEMESE | sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_ass
 NAR_INFO_COMUNIC_NAR | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro agg_info_comunicazione | TUTTI I GIORNI | 04:00 | | | X | |
 NAR_LANCIA_SNAP_STAD_STAE_STAS | sh /NAR/staging/SCRIPT/ScriptProd/Snap_Stad.sh | 1 Domenica del mese | 14:00 | | | X | | 
 NAR_LOCALITA_MEF | sh /NAR/staging/MEF/REGIME/SETUP/JOB/jpopnasc.sh | dal lunedì al sabato | 00:01 |  | | X | | 
-NAR_MEF_ASLBDA
+NAR_MEF_ASLBDA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro cancella_res_mef_aslbda | TUTTI I GIORNI | 23:00 |  | | X | |  
 NAR_FNC_MEDICI_DWH
 NAR_P564_0903
 NAR_PARAMETRI_MEF_NARB
@@ -51,8 +51,7 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 | ***************************************************** | ******************************************************************************************** | | | | | | ********************************************************************** |
 
-|<nobr>NAR_LOCALITA_MEF</nobr>|<nobr></nobr>|<nobr>dal lunedì al sabato</nobr>|<nobr>00:01</nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_MEF_ASLBDA</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro cancella_res_mef_aslbda</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
+ 
 |<nobr>NAR_FNC_MEDICI_DWH</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro FNC_MEDICI_DWH</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>18:30</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_P564_0903</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro nar_controlla_ass</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>19:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_PARAMETRI_MEF_NARB</nobr>|<nobr>sh /NAR/staging/MEF_B/REGIME/SETUP/JOB/jagg_path_narb.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>06:00</nobr>|<nobr>CONCATENA</nobr>|
