@@ -49,7 +49,7 @@ Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql):
 /NAR/staging/JOB_NAR/Sql
 i log sono in (alias : load):
 /NAR/staging/LOAD"
-| ***************************************************** | *************************************************************************************** | | | | | | ********************************************************************** |
+| ***************************************************** | ******************************************************************************************** | | | | | | ********************************************************************** |
 
 
 |<nobr>NAR_HR_FINEMESE</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql)</nobr>|<nobr>ogni 15 del mese</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
