@@ -30,8 +30,8 @@ NAR_FNC_MEDICI_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro FNC_MEDICI_
 NAR_P564_0903 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro nar_controlla_ass | TUTTI I GIORNI | 19:00 | | X | Tolto da fase dei parcheggi e |    
 NAR_PARAMETRI_MEF_NARB | sh /NAR/staging/MEF_B/REGIME/SETUP/JOB/jagg_path_narb.sh | TUTTI I GIORNI | 06:00 | | X | Tolto da fase dei parcheggi e |
 NAR_POPOLA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro popola_sosiacdi | dal lunedì al sabato | 22:00 | | X | |
-NAR_POPOLA_ASS_X_SIRE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_popola_ass_x_sire | TUTTI I GIORNI | 06:00 | | X | |
-NAR_POPOLA_TABELLA_CONSENSO
+NAR_POPOLA_ASS_X_SIRE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_popola_ass_x_sire | TUTTI I GIORNI | 23:00 | | X | |
+NAR_POPOLA_TABELLA_CONSENSO | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_popola_fse | TUTTI I GIORNI | 05:00 | | X | | 
 NAR_PREPARA_BKFM
 NAR_Refresh_FAST_FLUSAMPR
 P566_REFRESH_ASS.TI_DENORM_SEM
@@ -51,9 +51,6 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 | ***************************************************** | ******************************************************************************************** | | | | |***************************************** | **************************************************************************** |
 
- 
-|<nobr>NAR_POPOLA_ASS_X_SIRE</nobr>|<nobr></nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_POPOLA_TABELLA_CONSENSO</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_popola_fse</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>05:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_PREPARA_BKFM</nobr>|<nobr>sh /export/home/narprod/NAR/PRODUZIONE/NAR_prepara_bkfm.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>23:50</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_Refresh_FAST_FLUSAMPR</nobr>|<nobr>/export/home/ora10/schedulati/ksh/Refresh_FAST_FLUSAMPR.ksh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>04:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>P</nobr>|<nobr>566_REFRESH_ASS.TI_DENORM_SEM</nobr>|<nobr>/NAR/staging/SCRIPT/ScriptProd/refresh_assistibili_denorm_sem.sh</nobr>|<nobr>Ogni sei mesi 30/06 - 01/01</nobr>|<nobr>23:55</nobr>|<nobr>CONCATENA</nobr>|
