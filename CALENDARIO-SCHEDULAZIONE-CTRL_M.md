@@ -27,7 +27,7 @@ NAR_LANCIA_SNAP_STAD_STAE_STAS | sh /NAR/staging/SCRIPT/ScriptProd/Snap_Stad.sh 
 NAR_LOCALITA_MEF | sh /NAR/staging/MEF/REGIME/SETUP/JOB/jpopnasc.sh | dal lunedì al sabato | 00:01 | | | X | | 
 NAR_MEF_ASLBDA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro cancella_res_mef_aslbda | TUTTI I GIORNI | 23:00 | | | X | |  
 NAR_FNC_MEDICI_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro FNC_MEDICI_DWH | TUTTI I GIORNI | 18:30 | | | | |  
-NAR_P564_0903 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro nar_controlla_ass | TUTTI I GIORNI | 19:00 | | | X | | Tolto da fase dei parcheggi e |    
+NAR_P564_0903 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro nar_controlla_ass | TUTTI I GIORNI | 19:00 | | | X | Tolto da fase dei parcheggi e |    
 NAR_PARAMETRI_MEF_NARB
 NAR_POPOLA
 NAR_POPOLA_ASS_X_SIRE
