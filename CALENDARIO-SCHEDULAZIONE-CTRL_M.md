@@ -5,30 +5,30 @@
 | NOME JOB | PATH | DATA_SCHEDULAZIONE | START | SI| NO | Nome del job che rilascia | NOTE |
 --- | ---------------------------------------------- | --- | --- | --- | --- | --- | --- |
 P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | | | | 
-NAR_AGGIORNA_ISTAT_ASL | sh /NAR/staging/SCRIPT/ScriptProd/sqldcdcod.pro aggiorna_istat_asl | TUTTI I GIORNI | 18:30 | | | X | 
-NAR_AGG_CARICHI | sh /NAR/staging/SCRIPT/ScriptProd/agg_carichi.sh | TUTTI I GIORNI | 22:00 | | | X | spostato alle 3.00 del mattino in data 10/01/2022 |
-NAR_AGGIORNA_CELIACI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci | TUTTI I GIORNI | 18:30 | | | X | 
-NAR_AGGIORNA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_medici_gdc | TUTTI I GIORNI | 20;00 | | | X |
-NAR_Aggiorna_MOV37 | sh /NAR/staging/JOB_NAR/SH/aggiorna_37.sh | TUTTI I GIORNI | 03:00 | | | X |
-NAR_AGGIORNA_VR_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_aggiorna_vr_dwh | TUTTI I GIORNI | 23:00 | | | X | 
-NAR_AMBITI_CARENTI | sh /NAR/staging/SCRIPT/ScriptProd/Ambiti_Carenti.sh | Semestrale | 19:00 | | | X | 
+NAR_AGGIORNA_ISTAT_ASL | sh /NAR/staging/SCRIPT/ScriptProd/sqldcdcod.pro aggiorna_istat_asl | TUTTI I GIORNI | 18:30 | | X | | 
+NAR_AGG_CARICHI | sh /NAR/staging/SCRIPT/ScriptProd/agg_carichi.sh | TUTTI I GIORNI | 22:00 | | X | | spostato alle 3.00 del mattino in data 10/01/2022 |
+NAR_AGGIORNA_CELIACI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_celiaci | TUTTI I GIORNI | 18:30 | | X | | 
+NAR_AGGIORNA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro aggiorna_medici_gdc | TUTTI I GIORNI | 20;00 | | X | |
+NAR_Aggiorna_MOV37 | sh /NAR/staging/JOB_NAR/SH/aggiorna_37.sh | TUTTI I GIORNI | 03:00 | | X | |
+NAR_AGGIORNA_VR_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_aggiorna_vr_dwh | TUTTI I GIORNI | 23:00 | | X | | 
+NAR_AMBITI_CARENTI | sh /NAR/staging/SCRIPT/ScriptProd/Ambiti_Carenti.sh | Semestrale | 19:00 | | X | | 
 ~~NAR_BAC_DIFF~~ | ~~sh /NAR/staging/JOB_NAR/SH/differenze_aslbda.sh~~ | ~~TUTTI I GIORNI~~ | ~~01:00~~ | | | ~~X~~ | **DISMESSO** |
-NAR_BONIFICA_DENORM_ASS_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_ass_giorna | TUTTI I GIORNI | 18:30 | | X | | Rilascia quello sotto indicato | 
-NAR_BONIFICA_DENORM_MED_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna | TUTTI I GIORNI | | | X | | Rilascia quello sotto indicato |
-NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh | TUTTI I GIORNI | | | X | | Fine catena jobs |
-NAR_CRIC | /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh | TUTTI I GIORNI | 05:00 | | | X | |
-NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti | TUTTI I GIORNI | 23:59 | | | X | 
-NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | 1° giorno del mese | 00:10 | | | X | 
-NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche | TUTTI I GIORNI | 19:00 | | X | | Rilascia quello sotto indicato | 
-NAR_VARIAZIONI-ANAGRAFICHE | sh /NAR/staging/JOB_NAR/SH/AOS/comunicaVariazioniAnagrafiche_R.sh | TUTTI I GIORNI | | | X | | Fine catena jobs | 
-NAR_HR_FINEMESE | sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql) | ogni giorno 15 del mese | 23:00 | | | X | modificata da fine mese al giorno 15 del mese in data 09/03/2018 (nel pkg contenuto lancio funzione  FNC_POPOLA_CRONICI) |  
-NAR_INFO_COMUNIC_NAR | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro agg_info_comunicazione | TUTTI I GIORNI | 04:00 | | | X | | /export/home/dccron/schedulati/ksh/Agg_Info_Comunicazione.ksh |
-NAR_LANCIA_SNAP_STAD_STAE_STAS | sh /NAR/staging/SCRIPT/ScriptProd/Snap_Stad.sh | 1 Domenica del mese | 14:00 | | | X | | 
-NAR_LOCALITA_MEF | sh /NAR/staging/MEF/REGIME/SETUP/JOB/jpopnasc.sh | dal lunedì al sabato | 00:01 | | | X | | 
-NAR_MEF_ASLBDA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro cancella_res_mef_aslbda | TUTTI I GIORNI | 23:00 | | | X | |  
+NAR_BONIFICA_DENORM_ASS_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_ass_giorna | TUTTI I GIORNI | 18:30 | X | | | Rilascia quello sotto indicato | 
+NAR_BONIFICA_DENORM_MED_GIORNA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro bonifica_denorm_med_giorna | TUTTI I GIORNI | | X | | | Rilascia quello sotto indicato |
+NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/check_MED_ASS_DISA.sh | TUTTI I GIORNI | | X| | | Fine catena jobs |
+NAR_CRIC | /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh | TUTTI I GIORNI | 05:00 | | X | | |
+NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti | TUTTI I GIORNI | 23:59 | | X | | 
+NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | 1° giorno del mese | 00:10 | | X| | 
+NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche | TUTTI I GIORNI | 19:00 | X| | | Rilascia quello sotto indicato | 
+NAR_VARIAZIONI-ANAGRAFICHE | sh /NAR/staging/JOB_NAR/SH/AOS/comunicaVariazioniAnagrafiche_R.sh | TUTTI I GIORNI | | X | | | Fine catena jobs | 
+NAR_HR_FINEMESE | sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql) | ogni giorno 15 del mese | 23:00 | | X | | modificata da fine mese al giorno 15 del mese in data 09/03/2018 (nel pkg contenuto lancio funzione  FNC_POPOLA_CRONICI) |  
+NAR_INFO_COMUNIC_NAR | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro agg_info_comunicazione | TUTTI I GIORNI | 04:00 | | X | | | /export/home/dccron/schedulati/ksh/Agg_Info_Comunicazione.ksh |
+NAR_LANCIA_SNAP_STAD_STAE_STAS | sh /NAR/staging/SCRIPT/ScriptProd/Snap_Stad.sh | 1 Domenica del mese | 14:00 | | X | | | 
+NAR_LOCALITA_MEF | sh /NAR/staging/MEF/REGIME/SETUP/JOB/jpopnasc.sh | dal lunedì al sabato | 00:01 | | X | | | 
+NAR_MEF_ASLBDA | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro cancella_res_mef_aslbda | TUTTI I GIORNI | 23:00 | | X | | |  
 NAR_FNC_MEDICI_DWH | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro FNC_MEDICI_DWH | TUTTI I GIORNI | 18:30 | | | | |  
-NAR_P564_0903 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro nar_controlla_ass | TUTTI I GIORNI | 19:00 | | | X | Tolto da fase dei parcheggi e |    
-NAR_PARAMETRI_MEF_NARB | sh /NAR/staging/MEF_B/REGIME/SETUP/JOB/jagg_path_narb.sh | TUTTI I GIORNI | 06:00 | | | X | Tolto da fase dei parcheggi e |
+NAR_P564_0903 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro nar_controlla_ass | TUTTI I GIORNI | 19:00 | | X | | Tolto da fase dei parcheggi e |    
+NAR_PARAMETRI_MEF_NARB | sh /NAR/staging/MEF_B/REGIME/SETUP/JOB/jagg_path_narb.sh | TUTTI I GIORNI | 06:00 | | X | | Tolto da fase dei parcheggi e |
 NAR_POPOLA
 NAR_POPOLA_ASS_X_SIRE
 NAR_POPOLA_TABELLA_CONSENSO
