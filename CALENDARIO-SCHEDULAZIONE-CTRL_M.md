@@ -19,10 +19,10 @@ NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/c
 NAR_CRIC | /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh | TUTTI I GIORNI | 05:00 | | X | | |
 NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti | TUTTI I GIORNI | 23:59 | | X | | 
 NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | 1° giorno del mese | 00:10 | | X| | 
-NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche | TUTTI I GIORNI | 19:00 | X| |  Rilascia quello sotto indicato | 
+NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche | TUTTI I GIORNI | 19:00 | X| | Rilascia quello sotto indicato | 
 NAR_VARIAZIONI-ANAGRAFICHE | sh /NAR/staging/JOB_NAR/SH/AOS/comunicaVariazioniAnagrafiche_R.sh | TUTTI I GIORNI | | X | | Fine catena jobs | 
 NAR_HR_FINEMESE | sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql) | ogni giorno 15 del mese | 23:00 | | X | modificata da fine mese al giorno 15 del mese in data 09/03/2018 (nel pkg contenuto lancio funzione  FNC_POPOLA_CRONICI) |  
-NAR_INFO_COMUNIC_NAR | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro agg_info_comunicazione | TUTTI I GIORNI | 04:00 | | X |
+NAR_INFO_COMUNIC_NAR | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro agg_info_comunicazione | TUTTI I GIORNI | 04:00 | | X | | 
  /export/home/dccron/schedulati/ksh/Agg_Info_Comunicazione.ksh |
 NAR_LANCIA_SNAP_STAD_STAE_STAS | sh /NAR/staging/SCRIPT/ScriptProd/Snap_Stad.sh | 1 Domenica del mese | 14:00 | | X | | | 
 NAR_LOCALITA_MEF | sh /NAR/staging/MEF/REGIME/SETUP/JOB/jpopnasc.sh | dal lunedì al sabato | 00:01 | | X | | | 
