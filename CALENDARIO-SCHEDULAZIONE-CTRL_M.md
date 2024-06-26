@@ -19,7 +19,7 @@ NAR_BONIFICA_DENORM_INVIO_MAIL | sh /NAR/staging/MEF/script/CHECK_MED_ASS_DISA/c
 NAR_CRIC | /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jcric.sh | TUTTI I GIORNI | 05:00 | | | X | |
 NAR_DEBUG_ESITI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro delete_debug_esiti | TUTTI I GIORNI | 23:59 | | | X | 
 NAR_ELENCHI_ASL_MENSILE IMPORTANTE | sh /NAR/staging/JOB_NAR/SH/jelas_prod.sh | 1° giorno del mese | 00:10 | | | X | 
-NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE
+NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche | 1° giorno del mese | 19:00 | | X | | 
 NAR_VARIAZIONI-ANAGRAFICHE
 NAR_HR_FINEMESE
 NAR_INFO_COMUNIC_NAR
@@ -52,7 +52,7 @@ i log sono in (alias : load):
 | ***************************************************** | *************************************************************************************** | | | | | | ************************************ |
 
  
-|<nobr>NAR_ESTRAE_</nobr>|<nobr>VARIAZIONI_ANAGRAFICHE</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>19:00</nobr>|<nobr>CONCATENA</nobr>|
+|<nobr>NAR_ESTRAE_VARIAZIONI_ANAGRAFICHE</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro variazioni_anagrafiche</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>19:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_VARIAZIONI-ANAGRAFICH</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/AOS/comunicaVariazioniAnagrafiche_R.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_HR_FINEMESE</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/Ass.ti_FIME.sh (hr_conta_assistiti_fine_mese.sql)</nobr>|<nobr>ogni 15 del mese</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_INFO_COMUNIC_NAR</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcconf.pro agg_info_comunicazione</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>04:00</nobr>|<nobr>CONCATENA</nobr>|
