@@ -261,18 +261,4 @@ Prova di salto al header Links 01
 </h1>
 </table>
 
-<font color="blue">testo blu</font>
-<br/>
-ovvero:
-<br/>
-<font color="#0000FF">testo blu</font>
-
-
-
-<font face="Verdana, Arial, Helvetica, sans-serif" color="blue">testo blu in Verdana</font><br />
-<font face="Verdana, Arial, Helvetica, sans-serif" color="red">testo rosso</font><br />
-o meglio ancora:<br />
-<font face="Verdana, Arial, Helvetica, sans-serif" color="blue">testo blu in Verdana<br />
-<font color="red">testo rosso</font><br />
-</font>
-
+ 
