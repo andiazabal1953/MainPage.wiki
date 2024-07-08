@@ -50,6 +50,8 @@ Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql): | /NAR/stagin
 /NAR/staging/JOB_NAR/Sql | /NAR/staging/JOB_NAR/SH/extracom_no_latenza.sh |
 i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh |
 /NAR/staging/LOAD" | 
+| |
+1 FASE  PARCHEGGI   JOB_P5640902  IMPORTANTE | sh /NAR/staging/SCRIPT/ScriptProd/P5640902.sh | 2 domenica del mese | | | | NON ESEGUITO | 
 | ***************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
  
