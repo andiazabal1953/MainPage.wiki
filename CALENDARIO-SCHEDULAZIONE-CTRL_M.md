@@ -39,7 +39,7 @@ NAR_REPORT_SEMESTRALE | sh /NAR/staging/JOB_NAR/SH/jreport_semestrali.sh | Ogni 
 NAR_RIELABORA_BACHECA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro rielabora_bacheca | TUTTI I GIORNI | 03:00 | | X |
 NAR_RMED | sh /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jrmed.sh | TUTTI I GIORNI | 19:30 | | X |
 NAR_SANTER_TRANSFER_1 | /BeaDomains/NAR/AMS/sendChange.sh | Gira ogni 60 minuti | |
-NAR_SCP_TO_DDC
+NAR_SCP_TO_DDC | /oradata/DCOP/script/scp_to_DDC.sh | TUTTI I GIORNI | 02:00 | | X |
 NAR_STAT_MED_FORM_ASSOCI
 NAR_FNC_SCRIVI_VPM_PIC  
 PARCHEGGI   JOB_P5640901
@@ -51,8 +51,8 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 | ***************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
-|<nobr>NAR_SANTER_TRANSFER_1</nobr>|<nobr>/BeaDomains/NAR/AMS/se</nobr>|<nobr>ndChange.sh</nobr>|<nobr>Gira ogni 60 minuti</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_SCP_TO_DDC</nobr>|<nobr>/oradata/DCOP/script/scp_to_DDC.sh</nobr>|<</nobr>|<nobr>nobr>TUTTI I GIORNI</nobr>|<nobr>02:00</nobr>|<nobr>CONCATENA</nobr>|
+ 
+|<nobr>NAR_SCP_TO_DDC</nobr>|<nobr></nobr>|<</nobr>|<nobr>nobr></nobr>|<nobr>02:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_STAT_MED_FORM_ASSOCI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/Stat_Med_Form_Ass</nobr>|<nobr>oc.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_FNC_SCRIVI_VPM_PIC</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi</nobr>|<nobr>c</nobr>|<nobr>il 5 di ogni mese</nobr>|<nobr>02:30</nobr>|<nobr>CONCATENA</nobr>|
   
