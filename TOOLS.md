@@ -197,6 +197,21 @@ Prova di salto al header Links 01
 </div>
 
 
+     <table style="text-align: left; width: 100%;" border="1"
+ cellpadding="2" cellspacing="2" id="tabellas">
+  <tbody>
+     <tr> 
+              <td align="center"><p id="immaga1"></p></td>
+             <td align="center"><p id="immaga2"></p></td>       
+             <td align="center"><p id="immaga3"></p></td>
+                       </tr>
+                <tr> 
+       
+             <td align="center"><p id="immaga4"></p></td>
+             <td align="center"><p id="immaga5"></p></td>
+             <td align="center"><p id="immaga6"></p></td>
+               </tr>
+     <tr>
 
 
 
