@@ -51,8 +51,6 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 | ***************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
- 
-|<nobr>NAR_RMED</nobr>|<nobr></nobr>|<nobr></nobr>|<nobr>19:30</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_SANTER_TRANSFER_1</nobr>|<nobr>/BeaDomains/NAR/AMS/se</nobr>|<nobr>ndChange.sh</nobr>|<nobr>Gira ogni 60 minuti</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_SCP_TO_DDC</nobr>|<nobr>/oradata/DCOP/script/scp_to_DDC.sh</nobr>|<</nobr>|<nobr>nobr>TUTTI I GIORNI</nobr>|<nobr>02:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_STAT_MED_FORM_ASSOCI</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/Stat_Med_Form_Ass</nobr>|<nobr>oc.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
