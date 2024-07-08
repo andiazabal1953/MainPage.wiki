@@ -38,7 +38,7 @@ P566_REFRESH_ASS.TI_DENORM_SEM | /NAR/staging/SCRIPT/ScriptProd/refresh_assistib
 NAR_REPORT_SEMESTRALE | sh /NAR/staging/JOB_NAR/SH/jreport_semestrali.sh | Ogni sei mesi 02/07 - 03/01 | 21:00 | |
 NAR_RIELABORA_BACHECA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro rielabora_bacheca | TUTTI I GIORNI | 03:00 | | X |
 NAR_RMED | sh /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jrmed.sh | TUTTI I GIORNI | 19:30 | | X |
-NAR_SANTER_TRANSFER_1
+NAR_SANTER_TRANSFER_1 | /BeaDomains/NAR/AMS/sendChange.sh | Gira ogni 60 minuti | |
 NAR_SCP_TO_DDC
 NAR_STAT_MED_FORM_ASSOCI
 NAR_FNC_SCRIVI_VPM_PIC  
