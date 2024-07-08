@@ -190,28 +190,74 @@ Prova di salto al header Links 01
 </table>
 </body>
 
-<div class="row">
-  <div class="col-md-6 col-md-offset-3">
-    <h1>Hello World</h1>
-  </div>
-</div>
-
-
-     <table style="text-align: left; width: 100%;" border="1"
- cellpadding="2" cellspacing="2" id="tabellas">
-  <tbody>
-     <tr> 
-              <td align="center"><p id="immaga1"></p></td>
-             <td align="center"><p id="immaga2"></p></td>       
-             <td align="center"><p id="immaga3"></p></td>
-                       </tr>
-                <tr> 
-       
-             <td align="center"><p id="immaga4"></p></td>
-             <td align="center"><p id="immaga5"></p></td>
-             <td align="center"><p id="immaga6"></p></td>
-               </tr>
-     <tr>
-
-
+<table align=center bgcolor="lightyellow" border=2 bordercolor="lightblue" height=400 width=400 class="tabella"> <h1 font color="green">
+<tr>
+<td height=10 width=120 >Nome Giocatore</td>
+<td height=10 width=50 >Punti</td>
+<td height=10 width=50 >Vinte</td>
+<td height=10 width=50 >Pari</td>
+<td height=10 width=50 >Perse</td>
+</tr> <tr>
+<td height=10 width=120 >Marco</td>
+<td height=10 width=50 >3</td>
+<td height=10 width=50 >1</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+</tr> <tr>
+<td height=10 width=120 >Polmen</td>
+<td height=10 width=50 >3</td>
+<td height=10 width=50 >1</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+</tr> <tr>
+<td height=10 width=120 >Luigi</td>
+<td height=10 width=50 >3</td>
+<td height=10 width=50 >1</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+</tr> <tr>
+<td height=10 width=120 >Teo</td>
+<td height=10 width=50 >3</td>
+<td height=10 width=50 >1</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+</tr> <tr>
+<td height=10 width=120 >Tobo</td>
+<td height=10 width=50 >3</td>
+<td height=10 width=50 >1</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+</tr> <tr>
+<td height=10 width=120 >Niso</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >1</td>
+</tr> <tr>
+<td height=10 width=120 >Giacomo</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >1</td>
+</tr> <tr>
+<td height=10 width=120 >Simone</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >1</td>
+</tr> <tr>
+<td height=10 width=120 >Domi</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >1</td>
+</tr> <tr>
+<td height=10 width=120 >66</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >0</td>
+<td height=10 width=50 >1</td>
+</tr>
+</h1>
+</table>
 
