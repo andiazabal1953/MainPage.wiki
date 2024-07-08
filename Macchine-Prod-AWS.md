@@ -10,7 +10,7 @@
  <span style="color: #f2cf4a; font-family: Babas; font-size: 12em;">INSPIRATION DAY</span>
 
 
-<span style="font-size:0.2em;">Text goes here</span>
+<span style="font-size:0.1em;">Text goes here</span>
 
 
 
