@@ -43,7 +43,7 @@ NAR_SCP_TO_DDC | /oradata/DCOP/script/scp_to_DDC.sh | TUTTI I GIORNI | 02:00 | |
 NAR_STAT_MED_FORM_ASSOCI | sh /NAR/staging/SCRIPT/ScriptProd/Stat_Med_Form_Ass | TUTTI I GIORNI | 23:00 | | X | 
 NAR_FNC_SCRIVI_VPM_PIC | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi | 5 di ogni mese | 02:30 | 
 **PARCHEGGI   JOB_P5640901** | sh /NAR/staging/SCRIPT/ScriptProd/P5640901.sh | 2° domenica del mese | 16:00 | X | |
- | /NAR/staging/JOB_NAR/SH/parcheggi_iscritti_termine.sh |
+ | | /NAR/staging/JOB_NAR/SH/parcheggi_iscritti_termine.sh |
 "Script sh si trovano in (alias : jnarsh):
 /NAR/staging/JOB_NAR/SH
 Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql):
