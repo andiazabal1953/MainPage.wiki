@@ -52,7 +52,7 @@ i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh 
 /NAR/staging/LOAD" | 
 | |
 ~~1 FASE  PARCHEGGI   JOB_P5640902  IMPORTANTE~~ | ~~sh /NAR/staging/SCRIPT/ScriptProd/P5640902.sh~~ | ~~2 domenica del mese~~ | | | | NON ESEGUITO | 
-2 FASE PARCHEGGI JOB P5642501  IMPORTANTE | sh /NAR/staging/SCRIPT/ScriptProd/P5642501.sh | tutte le domeniche | 10;00 | X | |
+2 FASE PARCHEGGI JOB P5642501_IMPORTANTE | sh /NAR/staging/SCRIPT/ScriptProd/P5642501.sh | tutte le domeniche | 10;00 | X | |
 
 | ******************************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
