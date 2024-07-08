@@ -55,6 +55,23 @@ i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh 
 2 FASE PARCHEGGI JOB P5642501 IMPORTANTE | sh /NAR/staging/SCRIPT/ScriptProd/P5642501.sh | tutte le domeniche | 10;00 | X | |
 | ************************************************************ | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
+PRE STAMPE  JOB P564_1101 	sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro lancia_pres	il 5 del mese	16.00		X		Rilascia quello sotto indicato  (schedulazione al 5 di ogni mese SENZA CALENDARIO)
+NAR_Questura_VRAE	sh /NAR/staging/JOB_NAR/SH/lancio_jvrae.sh	31/03-30/06-30/09-31/12	01:00		X		Rilascia quello sotto indicato
+NAR_Questura_VRAE2	sh /NAR/staging/JOB_NAR/SH/lancio_jvrae2.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_Questura_VRAE12	sh /NAR/staging/JOB_NAR/SH/lancio_jvrae12.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_PARCHEGGI_EXTRA	sh /NAR/staging/JOB_NAR/SH/parcheggi_extra.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_QUESTURA_IRAE	sh /NAR/staging/JOB_NAR/SH/jirae.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_QUESTURA_IRAE2	sh /NAR/staging/JOB_NAR/SH/jirae2.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_QUESTURA_IRAE12	sh /NAR/staging/JOB_NAR/SH/jirae12.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_PREVISIONI_EXTRACOM	sh /NAR/staging/JOB_NAR/SH/previsioni_extra.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_ELABORA_ASSISTITI_EXTRACOM_NO_LATENZA	/NAR/staging/JOB_NAR/SH/extracom_no_latenza.sh	31/03-30/06-30/09-31/12			X		Rilascia quello sotto indicato
+NAR_ELENCO_ASSISTITI_EXTRACOM_IN_SCADENZA	/NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh	31/03-30/06-30/09-31/12					Fine catena jobs
+							
+NAR_ASS_CAMBIO_MED_CREG	sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro pkg_assistiti_cambio_med_creg	tutti i giorni	6.30				Dismesso per inutilizzo il 30/09/2022
+
+
+
+
  
   
   
