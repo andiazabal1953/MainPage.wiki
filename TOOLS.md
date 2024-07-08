@@ -180,15 +180,7 @@ Prova di salto al header Links 01
 </TABLE>
 
 
-<head>
-<script language="javascript">
-    function cambia_sfondo (x)
-    { document.getElementById(x).style.background='#008800'; }
-
-    function torna_sfondo (y)
-    { document.getElementById(y).style.background='#FFFFFF'; }
-</script>
-</head
+ 
 
 <body>
 <table border="1">
