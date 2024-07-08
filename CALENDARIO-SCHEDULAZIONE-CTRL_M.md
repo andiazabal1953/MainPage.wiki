@@ -44,10 +44,10 @@ NAR_STAT_MED_FORM_ASSOCI | sh /NAR/staging/SCRIPT/ScriptProd/Stat_Med_Form_Ass |
 NAR_FNC_SCRIVI_VPM_PIC | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi | 5 di ogni mese | 02:30 | 
 **PARCHEGGI   JOB_P5640901** | sh /NAR/staging/SCRIPT/ScriptProd/P5640901.sh | 2° domenica del mese | 16:00 | X | |
  | | /NAR/staging/JOB_NAR/SH/parcheggi_iscritti_termine.sh |
-"Script sh si trovano in (alias : jnarsh):  /NAR/staging/JOB_NAR/SH   Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql): | /NAR/staging/JOB_NAR/SH/parcheggi_scadenza_pediatria.sh |
+"Script sh si trovano in (alias : jnarsh):  /NAR/staging/JOB_NAR/SH   Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql):  /NAR/staging/JOB_NAR/Sql | /NAR/staging/JOB_NAR/SH/parcheggi_scadenza_pediatria.sh |
 | | /NAR/staging/JOB_NAR/SH/parcheggi_extra.sh |
 | | /NAR/staging/JOB_NAR/SH/previsioni_extra.sh |
-/NAR/staging/JOB_NAR/Sql | /NAR/staging/JOB_NAR/SH/extracom_no_latenza.sh |
+| | /NAR/staging/JOB_NAR/SH/extracom_no_latenza.sh |
 i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh |
 /NAR/staging/LOAD" | 
 | |
