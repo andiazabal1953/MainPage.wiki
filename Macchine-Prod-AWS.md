@@ -17,4 +17,13 @@
 
 | *********************** | ******** | ********************* | ********************* | ************************************** | *************** | ******** | ******** | ************** | ***************************************** | **************** | ******** | ******** |
 
+<TABLE>
+<TR> <TD> <I>Nominativo</I> </TD> <TD>Ich</TD> <TD>du</TD> <TD>er</TD> <TD>es</TD> <TD>sie</TD>
+</TR>
+<TR>
+<TD> <I>Accusativo</I></TD> <TD>mich</TD> <TD>dich</TD> <TD>ihn</TD> <TD>es</TD> <TD>sie</TD>
+</TR> <TR> <TD> <I>Dativo</I></TD> <TD>mir</TD> <TD>dir</TD> <TD>ihm</TD> <TD>ihm</TD> <TD>ihr</TD>
+</TR>
+</TABLE>
+
  	
