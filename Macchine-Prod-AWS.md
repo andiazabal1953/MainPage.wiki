@@ -1,5 +1,5 @@
 ***
-# **MACCHINE PROD AWS**
+# *MACCHINE PROD AWS*
 
 | Hostname on cloud | Utente | Nome applicativo | IP Primario Cloud| IP Secondari | Porte | CPU | RAM | OS | Partizioni dischi | Spazio totale | Colonna1 | Colonna2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
