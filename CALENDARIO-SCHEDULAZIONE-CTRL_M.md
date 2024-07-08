@@ -2,7 +2,7 @@
 ***
 # **Calendario Schedulazione 2024**
 
-| NOME JOB | PATH | DATA_SCHEDULAZIONE | START | SI| NO | Nome del job che rilascia | NOTE |
+| NOME JOB | PATH | DATA_SCHEDULAZIONE | START | SI| NO | Nome del job che rilascia | NOTE | TEST PROD CLOUD |
 --- | ---------------------------------------------- | --- | --- | --- | --- | --- | --- |
 P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | | | | 
 NAR_AGGIORNA_ISTAT_ASL | sh /NAR/staging/SCRIPT/ScriptProd/sqldcdcod.pro aggiorna_istat_asl | TUTTI I GIORNI | 18:30 | | X | | 
@@ -55,7 +55,7 @@ i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh 
 2 FASE PARCHEGGI JOB P5642501 IMPORTANTE | sh /NAR/staging/SCRIPT/ScriptProd/P5642501.sh | tutte le domeniche | 10;00 | X | |
 PRE STAMPE  JOB P564_1101 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro lancia_pres	| il 5 del mese	| 16.00 | X | | Rilascia quello sotto indicato  (schedulazione al 5 di ogni mese SENZA CALENDARIO) | Stampe previsioni scadenza IT iscritti a termine e  Pediatri (schedulazione al 5 di ogni mese SENZA CALENDARIO) | 
 
-| ************************************************************ | ******************************************************************************************** | ******************************** | | | |********************************************************************************************************* | **************************************************************************************** |
+| ************************************************************ | ******************************************************************************************** | ******************************** | | | |********************************************************************************************************* | **************************************************************************************** | PPPPPPPPPPPPPPPPPPPP |
   
 		X		
 NAR_Questura_VRAE	sh /NAR/staging/JOB_NAR/SH/lancio_jvrae.sh	31/03-30/06-30/09-31/12	01:00		X		Rilascia quello sotto indicato
