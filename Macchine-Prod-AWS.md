@@ -3,4 +3,5 @@
 
 | Hostname on cloud | Utente | Nome applicativo | IP Primario Cloud| IP Secondari | Porte | CPU | RAM | OS | Partizioni dischi | Spazio totale | Colonna1 | Colonna2 |
 |--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-P566_000 - P566_001 | sh NAR/staging/SCRIPT/ScriptProd/HR_SCARICO_DATI_NAR.sh | da calendario PAME | | | | 
+v1lin012344 | LI02SF01RW | da calendario PAME | ABAC | 10.218.18.12 | 10.218.18.253 (ABAC-MONTAGNA) | 8443 | 4 | 8 | RHEL 8.6 | "/dev/sda  50.0 GB  /dev/sdb  10.0 GB" | 60.0GB |||   
+ 	
