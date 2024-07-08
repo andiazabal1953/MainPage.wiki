@@ -35,7 +35,7 @@ NAR_POPOLA_TABELLA_CONSENSO | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fn
 NAR_PREPARA_BKFM | sh /export/home/narprod/NAR/PRODUZIONE/NAR_prepara_bkfm.sh | TUTTI I GIORNI | 23:50 | | X | | 
 NAR_Refresh_FAST_FLUSAMPR | /export/home/ora10/schedulati/ksh/Refresh_FAST_FLUSAMPR.ksh | TUTTI I GIORNI | 04:00 | | X | | 
 P566_REFRESH_ASS.TI_DENORM_SEM | /NAR/staging/SCRIPT/ScriptProd/refresh_assistibili_denorm_sem.sh | Ogni sei mesi 30/06 - 01/01 | 23:55 | | X | |
-NAR_REPORT_SEMESTRALE
+NAR_REPORT_SEMESTRALE | sh /NAR/staging/JOB_NAR/SH/jreport_semestrali.sh | Ogni sei mesi 02/07 - 03/01 | 21:00 | |
 NAR_RIELABORA_BACHECA_MEDICI
 NAR_RMED
 NAR_SANTER_TRANSFER_1
@@ -53,8 +53,8 @@ i log sono in (alias : load):
 
  
  
-|<nobr>P</nobr>|<nobr>566_REFRESH_ASS.TI_DENORM_SEM</nobr>|<nobr></nobr>|<nobr></nobr>|<nobr>23:55</nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_REPORT_SEME</nobr>|<nobr>STRALE</nobr>|<nobr>sh /NAR/staging/JOB_NAR/SH/jreport_semestrali.sh</nobr>|<nobr>Ogni sei mesi 02/07 - 03/01</nobr>|<nobr>21:00</nobr>|<nobr>CONCATENA</nobr>|
+ 
+|<nobr>NAR_REPORT_SEME</nobr>|<nobr>STRALE</nobr>|<nobr></nobr>|<nobr></nobr>|<nobr>21:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_RIELABORA_BACHECA_MEDICI<</nobr>|<nobr>/nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro rielabora_bacheca</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>03:00</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_RMED</nobr>|<nobr>sh /NAR/staging/MEF/R</nobr>|<nobr>EGIME/SETUP/JOB/lancio_jrmed.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>19:30</nobr>|<nobr>CONCATENA</nobr>|
 |<nobr>NAR_SANTER_TRANSFER_1</nobr>|<nobr>/BeaDomains/NAR/AMS/se</nobr>|<nobr>ndChange.sh</nobr>|<nobr>Gira ogni 60 minuti</nobr>|<nobr></nobr>|<nobr>CONCATENA</nobr>|
