@@ -161,3 +161,22 @@ Prova di salto al header Links 01
   - [Riga di Spiegazione numero 2](#Riga-di-premessa-numero-2)  
 
 
+# Intestazione 1
+## Intestazione 2
+### Intestazione 3
+#### Intestazione 4
+##### Intestazione 5
+###### Intestazione 6
+
+## Tabella in HTML
+
+<TABLE>
+<TR> <TD> <I>Nominativo</I> </TD> <TD>Ich</TD> <TD>du</TD> <TD>er</TD> <TD>es</TD> <TD>sie</TD>
+</TR>
+<TR>
+<TD> <I>Accusativo</I></TD> <TD>mich</TD> <TD>dich</TD> <TD>ihn</TD> <TD>es</TD> <TD>sie</TD>
+</TR> <TR> <TD> <I>Dativo</I></TD> <TD>mir</TD> <TD>dir</TD> <TD>ihm</TD> <TD>ihm</TD> <TD>ihr</TD>
+</TR>
+</TABLE>
+
+
