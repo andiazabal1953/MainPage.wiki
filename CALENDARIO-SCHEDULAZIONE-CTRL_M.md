@@ -37,7 +37,7 @@ NAR_Refresh_FAST_FLUSAMPR | /export/home/ora10/schedulati/ksh/Refresh_FAST_FLUSA
 P566_REFRESH_ASS.TI_DENORM_SEM | /NAR/staging/SCRIPT/ScriptProd/refresh_assistibili_denorm_sem.sh | Ogni sei mesi 30/06 - 01/01 | 23:55 | | X | |
 NAR_REPORT_SEMESTRALE | sh /NAR/staging/JOB_NAR/SH/jreport_semestrali.sh | Ogni sei mesi 02/07 - 03/01 | 21:00 | |
 NAR_RIELABORA_BACHECA_MEDICI | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro rielabora_bacheca | TUTTI I GIORNI | 03:00 | | X |
-NAR_RMED | sh /NAR/staging/MEF/R</nobr>|<nobr>EGIME/SETUP/JOB/lancio_jrmed.sh | TUTTI I GIORNI | 19:30 | | X |
+NAR_RMED | sh /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jrmed.sh | TUTTI I GIORNI | 19:30 | | X |
 NAR_SANTER_TRANSFER_1
 NAR_SCP_TO_DDC
 NAR_STAT_MED_FORM_ASSOCI
