@@ -45,11 +45,11 @@ NAR_FNC_SCRIVI_VPM_PIC | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scr
 **PARCHEGGI   JOB_P5640901** | sh /NAR/staging/SCRIPT/ScriptProd/P5640901.sh | 2° domenica del mese | 16:00 | X | |
  | | /NAR/staging/JOB_NAR/SH/parcheggi_iscritti_termine.sh |
 "Script sh si trovano in (alias : jnarsh): | /NAR/staging/JOB_NAR/SH/parcheggi_scadenza_pediatria.sh |
-/NAR/staging/JOB_NAR/SH | 
-Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql): |
-/NAR/staging/JOB_NAR/Sql |
+/NAR/staging/JOB_NAR/SH | /NAR/staging/JOB_NAR/SH/parcheggi_extra.sh |
+Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql): | /NAR/staging/JOB_NAR/SH/previsioni_extra.sh |
+/NAR/staging/JOB_NAR/Sql | /NAR/staging/JOB_NAR/SH/extracom_no_latenza.sh |
 i log sono in (alias : load): |
-/NAR/staging/LOAD" |
+/NAR/staging/LOAD" | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh |
 | ***************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
  
