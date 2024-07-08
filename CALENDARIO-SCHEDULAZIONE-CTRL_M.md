@@ -41,7 +41,7 @@ NAR_RMED | sh /NAR/staging/MEF/REGIME/SETUP/JOB/lancio_jrmed.sh | TUTTI I GIORNI
 NAR_SANTER_TRANSFER_1 | /BeaDomains/NAR/AMS/sendChange.sh | Gira ogni 60 minuti | |
 NAR_SCP_TO_DDC | /oradata/DCOP/script/scp_to_DDC.sh | TUTTI I GIORNI | 02:00 | | X |
 NAR_STAT_MED_FORM_ASSOCI | sh /NAR/staging/SCRIPT/ScriptProd/Stat_Med_Form_Ass | TUTTI I GIORNI | 23:00 | | X | 
-NAR_FNC_SCRIVI_VPM_PIC  
+NAR_FNC_SCRIVI_VPM_PIC | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi | 5 di ogni mese | 02:30 | 
 PARCHEGGI   JOB_P5640901
 "Script sh si trovano in (alias : jnarsh):
 /NAR/staging/JOB_NAR/SH
@@ -51,9 +51,7 @@ i log sono in (alias : load):
 /NAR/staging/LOAD"
 | ***************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
- 
-|<nobr>NAR_STAT_MED_FORM_ASSOCI</nobr>|<nobr></nobr>|<nobr>oc.sh</nobr>|<nobr>TUTTI I GIORNI</nobr>|<nobr>23:00</nobr>|<nobr>CONCATENA</nobr>|
-|<nobr>NAR_FNC_SCRIVI_VPM_PIC</nobr>|<nobr>sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scrivi_vpm_pi</nobr>|<nobr>c</nobr>|<nobr>il 5 di ogni mese</nobr>|<nobr>02:30</nobr>|<nobr>CONCATENA</nobr>|
+|<nobr>NAR_FNC_SCRIVI_VPM_PIC</nobr>|<nobr></nobr>|<nobr>c</nobr>|<nobr>il </nobr>|<nobr>02:30</nobr>|<nobr>CONCATENA</nobr>|
   
   
 ***
