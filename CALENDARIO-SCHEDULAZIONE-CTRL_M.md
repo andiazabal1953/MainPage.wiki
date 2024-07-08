@@ -54,7 +54,7 @@ i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh 
 ~~1 FASE  PARCHEGGI   JOB_P5640902  IMPORTANTE~~ | ~~sh /NAR/staging/SCRIPT/ScriptProd/P5640902.sh~~ | ~~2 domenica del mese~~ | | | | NON ESEGUITO | 
 2 FASE PARCHEGGI JOB P5642501 IMPORTANTE | sh /NAR/staging/SCRIPT/ScriptProd/P5642501.sh | tutte le domeniche | 10;00 | X | |
 PRE STAMPE  JOB P564_1101 | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro lancia_pres	| il 5 del mese	| 16.00 | X | | Rilascia quello sotto indicato  (schedulazione al 5 di ogni mese SENZA CALENDARIO) | Stampe previsioni scadenza IT iscritti a termine e  Pediatri (schedulazione al 5 di ogni mese SENZA CALENDARIO) | 
-| #################NOME_JOB#################### | #############################PATH############################# | ********** DATA SCHEDULAZIONE ******************************* | ************** START ****************** | SI | NO | ***************************************************************************************** NOME DEL JOB CHE RILASCIA **************** | ****************************** NOTE ********************************************************** | *****************TEST PROD CLOUD ***************** |
+| #################NOME_JOB#################### | #############################PATH############################# | ##########DATA_SCHEDULAZIONE ########## | ##########START########## | SI | NO | ##########NOME_DEL_JOB_CHE_RILASCIA########## | ##########NOTE########## | ##########TEST_PROD_CLOUD########## |
   
 		X		
 NAR_Questura_VRAE	sh /NAR/staging/JOB_NAR/SH/lancio_jvrae.sh	31/03-30/06-30/09-31/12	01:00		X		Rilascia quello sotto indicato
