@@ -48,8 +48,8 @@ NAR_FNC_SCRIVI_VPM_PIC | sh /NAR/staging/SCRIPT/ScriptProd/sqldcanag.pro fnc_scr
 /NAR/staging/JOB_NAR/SH | /NAR/staging/JOB_NAR/SH/parcheggi_extra.sh |
 Tutti gli sql lanciati dagli script .sh sono in (alias : jnarsql): | /NAR/staging/JOB_NAR/SH/previsioni_extra.sh |
 /NAR/staging/JOB_NAR/Sql | /NAR/staging/JOB_NAR/SH/extracom_no_latenza.sh |
-i log sono in (alias : load): |
-/NAR/staging/LOAD" | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh |
+i log sono in (alias : load): | /NAR/staging/JOB_NAR/SH/extracom_in_scadenza.sh |
+/NAR/staging/LOAD" | 
 | ***************************************************** | ******************************************************************************************** | ******************************** | | | |*********************************************************************** | **************************************************************************** |
   
  
