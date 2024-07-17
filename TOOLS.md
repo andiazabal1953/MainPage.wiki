@@ -75,15 +75,16 @@ https://blog.webdevsimplified.com
        * Item 3
 
 
-Elenco numerato
-1. prima riga
-1. seconda riga
-1. terza riga
-
 * Asterisks
 - Dash
 * List
   * Nested
+
+Lista numerata
+1. prima riga
+1. seconda riga
+1. terza riga
+
 
 + You can also use plus sign
 - You Can also use dash
