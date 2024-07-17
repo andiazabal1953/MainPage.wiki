@@ -65,7 +65,7 @@ https://blog.webdevsimplified.com
 
 ### **ORDERED LIST**
 1. First
-2. Second 
+1. Second 
 +  Item
    1.  This is a nested level 1  
    2.  This is a nested level 1
