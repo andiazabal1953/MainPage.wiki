@@ -7,10 +7,10 @@ To begin with the calculating of the numbers first you have to have the calculat
 ## Steps
 Once you've opened the app, you have to do the following:
 
-+  Select the first one of your numbers
-+  Select "+" symbol
-+  Select your other number
-+  Select the symbol "=" to see the result.
+1. Select the first one of your numbers
+1. Select "+" symbol
+1. Select your other number
+1. Select the symbol "=" to see the result.
 
 ## Result
 The result should be the exact sum and deduction of the two numbers.
