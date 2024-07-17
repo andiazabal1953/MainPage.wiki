@@ -3,13 +3,13 @@
 
 
 ## Prerequisites
-#### In this section provide a information on the steps, knowledge, or artifacts that the users needs to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.
+*In this section provide a information on the steps, knowledge, or artifacts that the users needs to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page.*
 
 ## Steps
-#### In this section provide the steps that the users needs to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
+*In this section provide the steps that the users needs to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.*
 
 ## Result
-#### In this section provide information on the expected result, once the user performs the steps of the task.
+*In this section provide information on the expected result, once the user performs the steps of the task.*
 
 ## Example
-#### In this section example on performing the steps to achieve the expected result.
+*In this section example on performing the steps to achieve the expected result.*
