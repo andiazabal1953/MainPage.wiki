@@ -1,5 +1,5 @@
 ## Summary
-* In this section you will learn how to add numbers with the calculator application.
+In this section you will learn how to add numbers with the calculator application.
 
 ## Prerequisites
 * To begin with the calculating of the numbers first you have to have the calculator app installed and to choose wisely your numbers.
