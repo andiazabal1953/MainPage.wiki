@@ -1,7 +1,6 @@
 
-Copertina, frontespizio
-
-Executive summary
+* Copertina, frontespizio
+* Executive summary
 Indice
 Elenco illustrazioni, tabelle
 Introduzione
