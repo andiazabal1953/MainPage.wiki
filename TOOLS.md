@@ -22,7 +22,7 @@ Riga di Spiegazione numero 2
 ###   3 cancelletti
 ####  4 cancelletti
 ##### 5 cancelletti  
-.  
+  
 *Questo è un testo in Italic preceduto con 1 asterico all'inizio + 1 asterisco alla fine del testo*
 
 _Questo è un testo in Italic preceduto con 1 underscore all'inizio + 1 underscore alla fine del testo_
